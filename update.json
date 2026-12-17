@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "2.2.4",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.4-v108-public-release-arm64.apk",
-  "sha256": "4e29ef5954995992ebd70f3315dd616dae8ce5a48e31ab7cabc08b37d2425c54",
-  "notes": "修复未开房/未收到房主响应时仍显示“已加入房间”的假状态：等待期间显示“正在加入房间…”，JOIN 重试 10 秒无响应后提示“加入失败：房主未响应”。保留局域网网络后台线程修复。公开正式签名版。"
+  "versionCode": 109,
+  "versionName": "2.2.5",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.5-v109-public-release-arm64.apk",
+  "sha256": "fbce6ef6fe0f9fa625ec9dc4ec1a058b27889b967c37513d887147416bab1850",
+  "notes": "新增局域网“开始游戏”：房主创建房间后启动 listen 服务器（+hostport 27015 +mp_gamemode +map）；房员加入后启动游戏，由原生 bridge 在主线程延迟执行 connect 房主IP:27015；修复局域网等待/假加入状态。"
 }
