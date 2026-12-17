@@ -1,0 +1,7 @@
+{
+  "versionCode": 105,
+  "versionName": "2.2.1",
+  "url": "https://github.com/a3080499571-cell/l4d2-epik-release/releases/download/v105/Epik-L4D2-2.2.1-v105-public-release-arm64.apk",
+  "sha256": "6604760a0342f4356e5aa59b4b5aaae9f1e34718f5eb709347b1e52306dd996f",
+  "notes": "自动更新与公网清单：启动时检查新版本（可关闭提示）；版本更新页自动拉取 jsDelivr 上的 update.json；更新仍需系统安装确认。公开正式签名版。"
+}
