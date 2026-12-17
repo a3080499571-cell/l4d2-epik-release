@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "2.2.9",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.9-v113-public-release-arm64.apk",
-  "sha256": "4b2a83930ede26495643e74a7c1d5e5be816d334e89879defd97bd665b531b22",
-  "notes": "修复游戏内输入法只有英文、不出中文：SDL DummyEdit 的 inputType 从 TYPE_TEXT_VARIATION_VISIBLE_PASSWORD(0x91) 改为 TYPE_CLASS_TEXT(0x1)，避免输入法误判为密码框而切到英文键盘。"
+  "versionCode": 114,
+  "versionName": "2.3.0",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.0-v114-public-release-arm64.apk",
+  "sha256": "3226a02730447398b2755b0bc07a041351e40f39f161247eac05d089bf98b95a",
+  "notes": "局域网新增房间聊天（UDP CHAT，房主转发）；同时包含 v113 游戏内中文输入修复与 v112 启动闪退修复。"
 }
