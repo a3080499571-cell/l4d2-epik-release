@@ -1,7 +1,7 @@
 {
-  "versionCode": 105,
-  "versionName": "2.2.1",
-  "url": "https://github.com/a3080499571-cell/l4d2-epik-release/raw/main/apk/Epik-L4D2-2.2.1-v105-public-release-arm64.apk",
-  "sha256": "6604760a0342f4356e5aa59b4b5aaae9f1e34718f5eb709347b1e52306dd996f",
-  "notes": "自动更新与公网清单：启动时检查新版本；更新页自动拉取 jsDelivr 清单；下载后校验 SHA-256，最后需系统安装确认。公开正式签名版。"
+  "versionCode": 106,
+  "versionName": "2.2.2",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.2-v106-public-release-arm64.apk",
+  "sha256": "1976b14a4aa9c87d1f0a7acd1d3c1d63c1035da293fc64ba23dbc5f4f04578dc",
+  "notes": "自动更新正式版：启动时自动检查（可稍后提示）；更新页自动拉取 GitHub Pages 上的 update.json；下载后校验 SHA-256，最后需系统安装确认。公开正式签名，R8+AppGuard+OLLVM。"
 }
