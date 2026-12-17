@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "2.2.7",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.7-v111-public-release-arm64.apk",
-  "sha256": "3599ffe1e2b117238c383cc45260f7d9ee08a751790d1c5743d28e21b973dc0b",
-  "notes": "局域网大厅顶部新增联机流程说明；创建房间后仍可修改地图/模式/难度并同步给房员；房主先开始游戏开服，房员再加入后开始游戏自动连接。"
+  "versionCode": 112,
+  "versionName": "2.2.8",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.8-v112-public-release-arm64.apk",
+  "sha256": "97c34cbeb79cbb85707e21723fcb4288a8f06aec890dbea5f990eb872e350465",
+  "notes": "修复 v111 单机开房后点开始游戏闪退：原生 bridge 不再在启动早期错误接管 SteamAPI_InitSafe（改为仅在真实票据就绪后安装）；保留局域网开始游戏/自动 connect、流程说明与地图可改。"
 }
