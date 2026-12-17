@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "2.2.8",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.8-v112-public-release-arm64.apk",
-  "sha256": "97c34cbeb79cbb85707e21723fcb4288a8f06aec890dbea5f990eb872e350465",
-  "notes": "修复 v111 单机开房后点开始游戏闪退：原生 bridge 不再在启动早期错误接管 SteamAPI_InitSafe（改为仅在真实票据就绪后安装）；保留局域网开始游戏/自动 connect、流程说明与地图可改。"
+  "versionCode": 113,
+  "versionName": "2.2.9",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.9-v113-public-release-arm64.apk",
+  "sha256": "4b2a83930ede26495643e74a7c1d5e5be816d334e89879defd97bd665b531b22",
+  "notes": "修复游戏内输入法只有英文、不出中文：SDL DummyEdit 的 inputType 从 TYPE_TEXT_VARIATION_VISIBLE_PASSWORD(0x91) 改为 TYPE_CLASS_TEXT(0x1)，避免输入法误判为密码框而切到英文键盘。"
 }
