@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "2.2.6",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.6-v110-public-release-arm64.apk",
-  "sha256": "84dd53c891960f21a590ef489d34f544699c78c12df9a7e3b4e074bf27243fa3",
-  "notes": "房间创建后仍可修改地图/模式/难度，房主修改后通过 ROOM 广播同步给房员；加入房间后才选地图也可以。保留“开始游戏”开服/自动 connect。"
+  "versionCode": 111,
+  "versionName": "2.2.7",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.2.7-v111-public-release-arm64.apk",
+  "sha256": "3599ffe1e2b117238c383cc45260f7d9ee08a751790d1c5743d28e21b973dc0b",
+  "notes": "局域网大厅顶部新增联机流程说明；创建房间后仍可修改地图/模式/难度并同步给房员；房主先开始游戏开服，房员再加入后开始游戏自动连接。"
 }
