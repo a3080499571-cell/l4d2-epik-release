@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "2.3.0",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.0-v114-public-release-arm64.apk",
-  "sha256": "3226a02730447398b2755b0bc07a041351e40f39f161247eac05d089bf98b95a",
-  "notes": "局域网新增房间聊天（UDP CHAT，房主转发）；同时包含 v113 游戏内中文输入修复与 v112 启动闪退修复。"
+  "versionCode": 115,
+  "versionName": "2.3.1",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.1-v115-public-release-arm64.apk",
+  "sha256": "33fa248aab0d8464f5e9090f7f31a92e11cb8d0425a77510876583cd2bf315ec",
+  "notes": "修复公开版 R8 混淆导致原生层找不到 LoginNetworkGuard.checkForNative 的问题：保留登录网络门禁类，恢复他人 Steam 账号登录；其余功能保持 v114。"
 }
