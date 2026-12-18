@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "2.3.3",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.3-v117-public-release-arm64.apk",
-  "sha256": "b656f16eac07f00383a6c443dbdce24dc6a22d565be689bfc0f388ce5c4f71b3",
-  "notes": "同步稳定修复：启动器/大厅任务留存（singleTop、alwaysRetainTaskState、configChanges）和 SDLSurface 后台保留 EGL 上下文；保留 v116 登录网络门禁修复。不含 EasyTier 实验功能。"
+  "versionCode": 118,
+  "versionName": "2.3.4",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.4-v118-public-release-arm64.apk",
+  "sha256": "71d055830540ff6b1a0df32c40459e98141612d510296db6cc13f51769b028d9",
+  "notes": "修复一键助手不再自动改写游戏路径；模组页增加打开模组文件夹并在刷新/恢复时重新读取游戏路径；版本更新移到玩家选项。"
 }
