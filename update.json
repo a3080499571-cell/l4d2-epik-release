@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "2.3.5",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.5-v119-public-release-arm64.apk",
-  "sha256": "b2f06cf85c753633766e112d2bed46360193ccd7f3daefa91fdb0222a8aaef48",
-  "notes": "模组页“打开模组文件夹”只打开当前游戏资源路径下的 left4dead2/addons；路径不对时提示修正，不再创建或打开手机默认 srceng 模组目录。"
+  "versionCode": 121,
+  "versionName": "2.3.7",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.7-v121-public-release-arm64.apk",
+  "sha256": "072b9fcc539b3cfbf64de1fd6e5ffb2819e3fa3149d974f36f52ba437be504e6",
+  "notes": "修复启动游戏闪退：回退不存在的 SurfaceHolder.setPreserveEGLContextOnPause 调用；赞助页两位 QQ 已打码。"
 }
