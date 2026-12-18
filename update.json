@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "2.3.9",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.9-v123-public-release-arm64.apk",
-  "sha256": "6cce7492f94ea6126cbd822034ceb5a81bade43410abaef7870ce7fa257703ee",
-  "notes": "一键助手自动识别真实游戏目录并修正无效路径；无 R8 混淆；已回退闪退 EGL 调用；赞助页 QQ 打码。"
+  "versionCode": 127,
+  "versionName": "2.4.3",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.4.3-v127-public-release-arm64.apk",
+  "sha256": "c8c42d67c0e8a794d482d6e38cc1fbc835d8dd3df19e0b5dbea5c0700ec4a2cd",
+  "notes": "模组文件夹改系统文件管理器/选择器并选完自动进入模组文件页；自动申请所有文件权限；工坊增加 CDN 镜像；无 R8 混淆；音效加强标注机型限制。"
 }
