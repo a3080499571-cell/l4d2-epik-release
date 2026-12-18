@@ -1,7 +1,7 @@
 {
-  "versionCode": 115,
-  "versionName": "2.3.1",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.1-v115-public-release-arm64.apk",
-  "sha256": "33fa248aab0d8464f5e9090f7f31a92e11cb8d0425a77510876583cd2bf315ec",
-  "notes": "修复公开版 R8 混淆导致原生层找不到 LoginNetworkGuard.checkForNative 的问题：保留登录网络门禁类，恢复他人 Steam 账号登录；其余功能保持 v114。"
+  "versionCode": 116,
+  "versionName": "2.3.2",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.3.2-v116-public-release-arm64.apk",
+  "sha256": "0225594ee4cfb7bc6cfb685f4280d6edd5fa07f1f721c0d4d32d706f880782c2",
+  "notes": "放宽登录网络门禁：移动数据/私人 Wi-Fi 不再要求系统 VALIDATED；Wi-Fi 无网络 ID 时允许用户确认后信任；VPN 直接允许；保留原生 LoginNetworkGuard 类。"
 }
