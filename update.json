@@ -1,7 +1,7 @@
 {
-  "versionCode": 127,
-  "versionName": "2.4.3",
-  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.4.3-v127-public-release-arm64.apk",
-  "sha256": "c8c42d67c0e8a794d482d6e38cc1fbc835d8dd3df19e0b5dbea5c0700ec4a2cd",
-  "notes": "模组文件夹改系统文件管理器/选择器并选完自动进入模组文件页；自动申请所有文件权限；工坊增加 CDN 镜像；无 R8 混淆；音效加强标注机型限制。"
+  "versionCode": 141,
+  "versionName": "2.5.7",
+  "url": "https://a3080499571-cell.github.io/l4d2-epik-release/apk/Epik-L4D2-2.5.7-v141-public-release-arm64.apk",
+  "sha256": "5dd13704aedb68d6991967344e2841c0898076e85fd3db429d14fe5554c528e7",
+  "notes": "公开正式版：无 R8 混淆；模组/版本一致性检查（可忽略一次）；系统文件夹选择与自动权限；顶部启动参数拆分（fps_max/cl_showfps走顶部，其余走 autoexec）；内部 Lua 诊断规则；默认玩家名 Survivor；应用名“求生之路2”。"
 }
